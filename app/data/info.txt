@@ -1,0 +1,1 @@
+Data folder to store local JSON if needed or mock data.
